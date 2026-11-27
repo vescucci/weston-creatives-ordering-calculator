@@ -126,7 +126,7 @@ const materials = {
 const products = {
   pendant: { name: 'Pendant', options: 
     [{ label: 'Design', choices: [
-      { label: 'Piece of Eight', parts: [{ material: 'copper' }] }
+      { label: 'Piece of Eight', parts: [{ material: 'copper' }] },
       { label: 'Flag', parts: [{ material: 'flagP' }] },
       { label: 'Rune', parts: [{ material: 'runeP' }] },
       { label: 'Skull', parts: [{ material: 'skullP' }] },
@@ -135,7 +135,7 @@ const products = {
     ]}] },
   hairpin: { name: 'Hairpin', options: 
     [{ label: 'Design', choices: [
-      { label: 'Standard', parts: [{ material: 'mild14', cut: 7}] }
+      { label: 'Standard', parts: [{ material: 'mild14', cut: 7}] },
       { label: 'Cross', parts: [{ material: 'crossHP' }] },
       { label: 'Cutlass', parts: [{ material: 'cutHP' }] },
       { label: 'Clover', parts: [{ material: 'cloverHP' }] },
@@ -158,7 +158,7 @@ const products = {
   hammer: { name: 'War Hammer', parts: [{ material: 'atlantic33', cut: 4 }, { material: 'sledgeHandle' }] },
   axe: { name: 'Axe', options:
     [{ label: 'Style', choices: [
-      { label: 'Hatchet', parts: [{material: '1045', cut: 4 }, {material: 'sledgeHandle' }] }
+      { label: 'Hatchet', parts: [{material: '1045', cut: 4 }, {material: 'sledgeHandle' }] },
       { label: 'Boarding', parts: [{material: 'atlantic33', cut: 4 }, {material: 'sledgeHandle' }] }
     ]}] },
   rogue: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
