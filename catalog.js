@@ -152,8 +152,8 @@ const products = {
   oyster: { name: 'Oyster Shucker', parts: [{ material: 'stainless12', cut: 5 }] },
   wand: { name: 'Magic Wand', parts: [{ material: 'mild38', cut: 9 }] },
   horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', count: 0.5 }] },
-  knife: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
-  dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike' }] },
+  knife: { name: 'Railspike Knife', parts: [{ material: 'spike', count: 1 }] },
+  dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike', count: 1 }] },
   adventure: { name: 'Adventure Knife', parts: [{ material: '1075', cut: 6 }] },
   blacksmith: { name: 'Blacksmith Knife', parts: [{ material: 'BSKblank' }] },
   hammer: { name: 'War Hammer', parts: [{ material: 'atlantic33', cut: 4 }, { material: 'sledgeHandle' }] },
@@ -162,11 +162,11 @@ const products = {
       { label: 'Hatchet', parts: [{material: '1045', cut: 4 }, {material: 'sledgeHandle' }] },
       { label: 'Boarding', parts: [{material: 'atlantic33', cut: 4 }, {material: 'sledgeHandle' }] }
     ]}] },
-  rogue: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
+  rogue: { name: 'Railspike Knife', parts: [{ material: 'spike'}] },
   dussack: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   cutlass: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   spear: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   hhsword: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   
-  harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
+  harvest: { name: 'Harvest Knife', parts: [{ material: 'spike', count: 1 }] },
 }
