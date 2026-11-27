@@ -5,6 +5,7 @@ const locations = [
 ]
 
 const materials = {
+  //Pendants
   copper: {
     name: 'Copper Pendant Blank', 
     unit: 'Blank',
@@ -35,7 +36,7 @@ const materials = {
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
-  
+  //Hairpins
   crossHP: { 
     name: 'Cross Hairpin Blank', 
     unit: 'Blank',
@@ -71,7 +72,7 @@ const materials = {
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
-  
+  //Stainless
   stainless38: {
     name: '304 Stainless Steel · 3/8″ Square Bar · 72″',
     barLength: 72,
@@ -82,7 +83,7 @@ const materials = {
     barLength: 72,
     suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
   },
-
+  //Mild
   mild14: { 
     name: '1018 Mild Steel · 1/4″ Square Bar · 72″', 
     barLength: 72,
@@ -93,7 +94,7 @@ const materials = {
     barLength: 72,
     suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
   },
-
+  //Knives
   spike: { name: 'Railroad Spikes', pack: 100, unit: 'Bucket', plural: 'Buckets' 
   },
   shoes: { name: 'Horseshoes', pack: 20, unit: 'Box', plural: 'Boxes' 
@@ -101,7 +102,7 @@ const materials = {
 
   1075: { 
     name: '1075 High Carbon Steel · 1" x 1/4″ Rectangle Bar · 48″', 
-    barLength: 72,
+    barLength: 48,
     suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
   },
   BSKblank: {
@@ -109,7 +110,7 @@ const materials = {
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
-  
+  //Hammer/Axe Materials
   atlantic33: {
     name: 'A33 Steel · 1 1/4″ Hex Bar · 12″',
     barLength: 12,
@@ -137,7 +138,7 @@ const products = {
     [{ label: 'Design', choices: [
       { label: 'Standard', parts: [{ material: 'mild14', cut: 7}] },
       { label: 'Cross', parts: [{ material: 'crossHP' }] },
-      { label: 'Cutlass', parts: [{ material: 'cutHP' }] },
+      { label: 'Cutlass', parts: [{ material: 'cutlassHP' }] },
       { label: 'Clover', parts: [{ material: 'cloverHP' }] },
       { label: 'Dragon', parts: [{ material: 'dragonHP' }] },
       { label: 'Skull', parts: [{ material: 'skullHP' }] },
