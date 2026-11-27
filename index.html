@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ordering Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <section id="calculator">
+    <h1>Ordering Calculator</h1>
+    <form id="add" class="fields">
+      <label>Item<select id="product" required><option value="">Select an item</option></select></label>
+      <div id="options" class="fields"></div>
+      <label>Quantity<input id="quantity" type="number" min="1" max="99999" step="1" value="1" required></label>
+      <button>Add</button>
+    </form>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Order items">
+      <table>
+        <thead><tr><th>#</th><th>Item</th><th>Quantity</th><th>Calculation</th><th>Raw Product</th><th>Total</th><th aria-label="Actions"></th></tr></thead>
+        <tbody id="items"><tr><td colspan="7">Add an item to start the order.</td></tr></tbody>
+      </table>
+    </div>
+    <form id="submit" class="fields">
+      <label>Name<input id="manager" maxlength="100" autocomplete="name" required></label>
+      <label>Location<select id="location" required><option value="">Select a location</option></select></label>
+      <button id="submit-button" disabled>Submit</button>
+    </form>
+  </section>
+  <section id="order" hidden>
+    <h1 tabindex="-1" id="order-title">Generated Order List</h1>
+    <dl><div><dt>Location</dt><dd id="order-location"></dd></div><div><dt>Manager</dt><dd id="order-manager"></dd></div></dl>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Materials to purchase">
+      <table>
+        <thead><tr><th>#</th><th>Material</th><th>Quantity</th><th>Supplier</th><th>Link</th></tr></thead>
+        <tbody id="purchases"></tbody>
+      </table>
+    </div>
+    <div class="fields controls">
+      <button id="back" type="button">Back to calculator</button>
+      <button id="print" type="button">Print / Save as PDF</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>
