@@ -99,7 +99,7 @@ const materials = {
   },
   shoes: { name: 'Horseshoes · Size 0 · Diamond Classic', unit: 'Horseshoe', plural: 'Horseshoes' 
   },
-
+  //High Carbon Knives
   1075: { 
     name: '1075 High Carbon Steel · 1" x 1/4″ Rectangle Bar · 48″', 
     barLength: 48,
