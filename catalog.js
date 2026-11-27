@@ -151,7 +151,7 @@ const products = {
   marlin: { name: 'Marlinspike', parts: [{ material: 'stainless38', cut: 5 }] },
   oyster: { name: 'Oyster Shucker', parts: [{ material: 'stainless12', cut: 5 }] },
   wand: { name: 'Magic Wand', parts: [{ material: 'mild38', cut: 9 }] },
-  horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', cut: 0.5 }] },
+  horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', count: 0.5 }] },
   knife: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike' }] },
   adventure: { name: 'Adventure Knife', parts: [{ material: '1075', cut: 6 }] },
