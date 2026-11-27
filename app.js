@@ -165,6 +165,8 @@ get('submit').addEventListener('submit', event => {
       const line = document.createElement('div')
       const link = document.createElement('a')
       link.href = supplier.url
+      link.target = '_blank'
+      link.rel = 'noopener'
       link.textContent = supplier.label ?? supplier.name
       line.append(link)
       links.append(line)
