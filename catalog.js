@@ -97,7 +97,7 @@ const materials = {
   //Knives
   spike: { name: 'Railroad Spikes', pack: 100, unit: 'Bucket', plural: 'Buckets' 
   },
-  shoes: { name: 'Horseshoes', barLength: 2, unit: 'Horseshoe', plural: 'Horseshoes' 
+  shoes: { name: 'Horseshoes', pack: 20, unit: 'Horseshoe', plural: 'Horseshoes' 
   },
 
   1075: { 
@@ -151,7 +151,7 @@ const products = {
   marlin: { name: 'Marlinspike', parts: [{ material: 'stainless38', cut: 5 }] },
   oyster: { name: 'Oyster Shucker', parts: [{ material: 'stainless12', cut: 5 }] },
   wand: { name: 'Magic Wand', parts: [{ material: 'mild38', cut: 9 }] },
-  horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', cut: 1 }] },
+  horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', cut: 0.5 }] },
   knife: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike' }] },
   adventure: { name: 'Adventure Knife', parts: [{ material: '1075', cut: 6 }] },
