@@ -91,8 +91,14 @@ function renderItems() {
     function updateTotals(current) {
       calculation.replaceChildren()
       total.replaceChildren()
+    
       addLines(calculation, current.map(need => need.cut ? need.pieces + ' × ' + need.cut + '″' : String(need.pieces)))
-      addLines(total, current.map(need => { const material = materials[need.id] const orderCount = Math.ceil(need.count / (material.pack ?? 1)) return amount(material, orderCount) } ))
+    
+      addLines(total, current.map(need => {
+        const material = materials[need.id]
+        const orderCount = Math.ceil(need.count / (material.pack ?? 1))
+        return amount(material, orderCount)
+      }))
     }
     quantity.addEventListener('change', () => {
       if (!quantity.checkValidity()) {
