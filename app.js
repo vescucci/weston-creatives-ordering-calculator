@@ -130,7 +130,7 @@ get('add').addEventListener('submit', event => {
   }
   if (existing) existing.quantity = quantity
   else rows.push({ product, choices, quantity })
-  quantityField.value = 1
+  quantityField.value = ''
   renderItems()
   productField.focus()
 })
