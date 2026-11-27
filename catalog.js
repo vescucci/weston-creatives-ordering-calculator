@@ -97,7 +97,7 @@ const materials = {
   //Knives
   spike: { name: 'Railroad Spikes', pack: 100, unit: 'Bucket', plural: 'Buckets' 
   },
-  shoes: { name: 'Horseshoes', pack: 20, unit: 'Horseshoe', plural: 'Horseshoes' 
+  shoes: { name: 'Horseshoes · Size 0 · Diamond Classic', unit: 'Horseshoe', plural: 'Horseshoes' 
   },
 
   1075: { 
