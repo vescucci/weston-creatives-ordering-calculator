@@ -92,7 +92,7 @@ function renderItems() {
       calculation.replaceChildren()
       total.replaceChildren()
       addLines(calculation, current.map(need => need.cut ? need.pieces + ' × ' + need.cut + '″' : String(need.pieces)))
-      addLines(total, current.map(need => materials[need.id].pack ? need.pieces + ' pieces required' : amount(materials[need.id], need.count)))
+      addLines(total, current.map(need => materials[need.id].pack ? need.pieces + ' pieces required' : amount(materials[need.id], Math.ceil(need.count)))
     }
     quantity.addEventListener('change', () => {
       if (!quantity.checkValidity()) {
