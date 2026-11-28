@@ -97,7 +97,7 @@ const materials = {
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
     ]
   },
-  stainlesss3x3: {
+  stainless3x3: {
     name: '304 Stainless Steel · 3″ x 1/8" Rectangle Bar · 72″', 
     barLength: 72,
     suppliers: [
@@ -168,7 +168,7 @@ const materials = {
     suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/', label: 'Account' }]
   },
   rakeHandle: {
-    name: 'Rake Handle with Ferrule · 66" · AA + Handpicked + No Lacquer',',
+    name: 'Rake Handle with Ferrule · 66" · AA + Handpicked + No Lacquer',
     unit: 'Handle',
     suppliers: [{ name: 'House Handle', url: 'https://www.househandle.com/product-page/rake-handle-with-ferrule?variantId=1d072ae6-957f-43e4-b9c9-5a240f80a89e' }]
   },
@@ -201,13 +201,13 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   //Helhound Sword Materials
-  hhBlank: { 
+  hhBlade: { 
     name: 'Helhound Sword Blank', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   hhGuard: { 
-    name: 'Helhound Sword Guard · A36/1008 Mild Steel + .50"/12.7mm'', 
+    name: 'Helhound Sword Guard · A36/1008 Mild Steel + .50"/12.7mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -217,7 +217,7 @@ const materials = {
     suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/', label: 'Account' }]
   },
   hhSpacer: { 
-    name: 'Helhound Sword Spacer · A36/1008 Mild Steel + .50"/12.7mm'', 
+    name: 'Helhound Sword Spacer · A36/1008 Mild Steel + .50"/12.7mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
