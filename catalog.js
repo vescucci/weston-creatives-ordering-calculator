@@ -260,8 +260,8 @@ const products = {
   oyster: { name: 'Oyster Shucker', parts: [{ material: 'stainless12', cut: 5 }] },
   wand: { name: 'Magic Wand', parts: [{ material: 'mild38', cut: 9 }] },
   horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', count: 0.5 }] },
-  knife: { name: 'Railspike Knife', parts: [{ material: 'spike', count: 1 }] },
-  dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike', count: 1 }] },
+  knife: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
+  dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike' }] },
   adventure: { name: 'Adventure Knife', parts: [{ material: '1075', cut: 6 }] },
   blacksmith: { name: 'Blacksmith Knife', parts: [{ material: 'blacksmithblank' }] },
   hammer: { name: 'War Hammer', parts: [{ material: 'atlantic33', cut: 4 }, { material: 'sledgeHandle' }] },
@@ -284,7 +284,7 @@ const products = {
     }]
   },
   hhsword: { name: 'Helhound Sword', 
-      parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf'}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
+      parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
   //Seasonal Items
   chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6 }, {material: 'stainless3x3', cut: 3 }] },
   harvest: { name: 'Harvest Knife', parts: [{ material: 'spike', count: 1 }] },
