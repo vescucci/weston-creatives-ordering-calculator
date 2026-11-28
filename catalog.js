@@ -87,7 +87,11 @@ const materials = {
   mild14: { 
     name: '1018 Mild Steel · 1/4″ Square Bar · 72″', 
     barLength: 72,
-    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
+    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }].
+    suppliers: [
+      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
+    ]
   },
   mild38: { 
     name: '1018 Mild Steel · 3/8″ Square Bar · 72″', 
@@ -133,7 +137,9 @@ const products = {
       { label: 'Skull', parts: [{ material: 'skullP' }] },
       { label: 'Beerstine', parts: [{ material: 'beerP' }] },
       { label: 'Dragon', parts: [{ material: 'dragonP' }] },
-    ]}] },
+    ]
+    }]
+  },
   hairpin: { name: 'Hairpin', options: 
     [{ label: 'Design', choices: [
       { label: 'Standard', parts: [{ material: 'mild14', cut: 7}] },
@@ -144,7 +150,9 @@ const products = {
       { label: 'Skull', parts: [{ material: 'skullHP' }] },
       { label: 'Sword', parts: [{ material: 'swordHP' }] },
       { label: 'Whale Tail', parts: [{ material: 'tailHP' }] },
-    ]}] },
+    ]
+    }] 
+  },
   coin: { name: 'Piece of Eight', parts: [{ material: 'copper' }] },
   cane: { name: 'Candy Cane', parts: [{ material: 'mild14', cut: 7 }] },
   cheese: { name: 'Cheese Knife', parts: [{ material: 'stainless38', cut: 5 }] },
@@ -161,7 +169,9 @@ const products = {
     [{ label: 'Style', choices: [
       { label: 'Hatchet', parts: [{material: '1045', cut: 4 }, {material: 'sledgeHandle' }] },
       { label: 'Boarding', parts: [{material: 'atlantic33', cut: 4 }, {material: 'sledgeHandle' }] }
-    ]}] },
+    ]
+    }]
+  },
   rogue: { name: 'Railspike Knife', parts: [{ material: 'spike'}] },
   dussack: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   cutlass: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
