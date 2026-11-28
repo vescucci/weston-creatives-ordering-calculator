@@ -87,7 +87,6 @@ const materials = {
   mild14: { 
     name: '1018 Mild Steel · 1/4″ Square Bar · 72″', 
     barLength: 72,
-    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }].
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
