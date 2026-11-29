@@ -127,7 +127,7 @@ const materials = {
     name: 'Railroad Spikes · L-Shape Head · 6" Square Shank', 
     pack: 100, 
     unit: 'Bucket', plural: 'Buckets',
-    suppliers: [{ name: 'Alex Holt from FLT Geosystems", url: '(954) 763-5300', label: 'Office' }]
+    suppliers: [{ name: 'Alex Holt from FLT Geosystems', url: '(954) 763-5300', label: 'Office' }]
   },
   shoes: { 
     name: 'Horseshoes · Size 0 · Diamond Classic', 
