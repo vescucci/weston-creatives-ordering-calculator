@@ -38,7 +38,7 @@ const materials = {
   },
   //Hairpins
   crossHP: { 
-    name: 'Cross Hairpin Blank', 
+    name: 'Cross Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
@@ -78,7 +78,7 @@ const materials = {
     barLength: 72,
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
-      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/stainless-steel/0-25-stainless-square-bar-304-304l-annealed-cold-finish/pid/427'}
     ]
   },
   stainless38: {
@@ -86,7 +86,7 @@ const materials = {
     barLength: 72,
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
-      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/stainless-steel/0-375-stainless-square-bar-304-304l-annealed-cold-finish/pid/429'}
     ]
   },
   stainless12: {
@@ -94,7 +94,7 @@ const materials = {
     barLength: 72,
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
-      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/stainless-steel/0-5-stainless-square-bar-304-304l-annealed-cold-finish/pid/431'}
     ]
   },
   stainless3x3: {
@@ -117,21 +117,36 @@ const materials = {
   mild38: { 
     name: '1018 Mild Steel · 3/8″ Square Bar · 72″', 
     barLength: 72,
-    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
+    suppliers: [
+      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=599'},
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/carbon-steel/0-375-carbon-steel-square-bar-1018-cold-finish/pid/7089'}
+    ]
   },
   //Knives
-  spike: { name: 'Railroad Spikes', pack: 100, unit: 'Bucket', plural: 'Buckets' 
+  spike: { 
+    name: 'Railroad Spikes · L-Shape Head · 6" Square Shank', 
+    pack: 100, 
+    unit: 'Bucket', plural: 'Buckets',
+    suppliers: [{ name: 'Alex Holt from FLT Geosystems", url: '(954) 763-5300', label: 'Office' }]
   },
-  shoes: { name: 'Horseshoes · Size 0 · Diamond Classic', unit: 'Horseshoe', plural: 'Horseshoes' 
+  shoes: { 
+    name: 'Horseshoes · Size 0 · Diamond Classic', 
+    unit: 'Horseshoe', plural: 'Horseshoes',
+    suppliers: [{ name: 'Centaur Forge', url: 'https://www.centaurforge.com/Size-0-Diamond-Classic-Plain/productinfo/DC0/' }]
   },
   //High Carbon Knives
   1075: { 
     name: '1075 High Carbon Steel · 1" x 1/4″ Rectangle Bar · 48″', 
     barLength: 48,
-    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
+    suppliers: [{ name: 'New Jersey Steel Baron', url: 'https://newjerseysteelbaron.com/product/1075hr/?attribute_pa_finishing-thickness=250&attribute_pa_thickness-range=265-270&attribute_pa_width=1&attribute_pa_length=48&attribute_pa_finish=hot-rolled&attribute_pa_steel-type=oversized' }]
   },
   blacksmithblank: {
-    name: 'Blacksmith Knife Blank', 
+    name: 'Blacksmith Knife Blank · 1095 + .190"/6.3mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  chopper: {
+    name: 'Herb Chopper Blank · 1095 + .190"/6.3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -153,7 +168,7 @@ const materials = {
   },
   //Boar Spear Materials
   spearhead: {
-    name: 'Boar Spearhead Blank · 4130 Chromoly · .119"/3mm',
+    name: 'Boar Spearhead Blank · 4130 Chromoly + .119"/3mm',
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -186,7 +201,7 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   cutSpacer: { 
-    name: 'Cutlass Spacer Blank · A36/1008 Mild Steel + .250"/6.35mm', 
+    name: 'Cutlass Spacer Blank · A36/1008 Mild Steel + .250"/6.3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -196,13 +211,13 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   cutPommel: { 
-    name: 'Cutlass Pommel Blank · A36/1008 Mild Steel + .250"/6.35mm', 
+    name: 'Cutlass Pommel Blank · A36/1008 Mild Steel + .250"/6.3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   //Helhound Sword Materials
   hhBlade: { 
-    name: 'Helhound Sword Blank', 
+    name: 'Helhound Sword Blank · 4130 Chromoly + .190"/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -229,6 +244,7 @@ const materials = {
 }
 
 const products = {
+  //Pendants & Small Items
   pendant: { name: 'Pendant', options: 
     [{ label: 'Design', choices: [
       { label: 'Piece of Eight', parts: [{ material: 'copper' }] },
@@ -253,17 +269,19 @@ const products = {
     ]
     }] 
   },
-  coin: { name: 'Piece of Eight', parts: [{ material: 'copper' }] },
   cane: { name: 'Candy Cane', parts: [{ material: 'mild14', cut: 7 }] },
+  //Medium Items
   cheese: { name: 'Cheese Knife', parts: [{ material: 'stainless38', cut: 5 }] },
   marlin: { name: 'Marlinspike', parts: [{ material: 'stainless38', cut: 5 }] },
   oyster: { name: 'Oyster Shucker', parts: [{ material: 'stainless12', cut: 5 }] },
   wand: { name: 'Magic Wand', parts: [{ material: 'mild38', cut: 9 }] },
+  //Knives
   horseshoe: { name: 'Horseshoe Knife', parts: [{ material: 'shoes', count: 0.5 }] },
   knife: { name: 'Railspike Knife', parts: [{ material: 'spike' }] },
   dagger: { name: 'Railspike Dagger', parts: [{ material: 'spike' }] },
   adventure: { name: 'Adventure Knife', parts: [{ material: '1075', cut: 6 }] },
   blacksmith: { name: 'Blacksmith Knife', parts: [{ material: 'blacksmithblank' }] },
+  //Large Items
   hammer: { name: 'War Hammer', parts: [{ material: 'atlantic33', cut: 4 }, { material: 'sledgeHandle' }] },
   axe: { name: 'Axe', options:
     [{ label: 'Style', choices: [
@@ -287,5 +305,13 @@ const products = {
       parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
   //Seasonal Items
   chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6 }, {material: 'stainless3x3', cut: 3 }] },
-  harvest: { name: 'Harvest Knife', parts: [{ material: 'spike', count: 1 }] },
+  harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
+  chopper: { name: 'Herb Chopper', parts: [{ material: 'chopper' }] },
+  
+  ornament: { name: 'Ornament', options:
+    [{label: 'Design', choices: [
+      {label: 'Snowflake', parts: [{ material: 'chopper' }] }
+    ]
+    }]
+  },
 }
