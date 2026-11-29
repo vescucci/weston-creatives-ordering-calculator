@@ -159,7 +159,7 @@ const materials = {
   1045: { 
     name: '1045 Medium Carbon Steel · 1 1/4" Square Bar · 72″', 
     barLength: 72,
-    suppliers: [{ name: 'Metals Depot/Online Metals', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square' }]
+    suppliers: [{ name: 'McMaster-Carr', url: 'https://www.mcmaster.com/6545K37-6545K372/' }]
   },
   sledgeHandle: { 
     name: 'Sledge Handle · AA + Handpicked + Octagon + No Lacquer', 
@@ -240,7 +240,53 @@ const materials = {
     name: 'Helhound Sword Pommel · AlSi10Mg Aluminum + Sandblasted Matte + Gray', 
     unit: 'Print',
     suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/', label: 'Account' }]
-  }
+  },
+  //Ornaments
+  jBell: { 
+    name: 'Jingle Bell Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  angel: { 
+    name: 'Angel Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  sBell: { 
+    name: 'Silver Bell Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  tree: { 
+    name: 'Christmas Tree Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  gingerbread: { 
+    name: 'Gingerbread Man Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  deer: { 
+    name: 'Reindeer Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  snowflake: { 
+    name: 'Snowflake Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  snowman: { 
+    name: 'Snowman Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  wreath: { 
+    name: 'Wreath Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
 }
 
 const products = {
@@ -305,13 +351,22 @@ const products = {
       parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
   //Seasonal Items
   chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6 }, {material: 'stainless3x3', cut: 3 }] },
+  
   harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
   chopper: { name: 'Herb Chopper', parts: [{ material: 'chopper' }] },
   
   ornament: { name: 'Ornament', options:
     [{label: 'Design', choices: [
-      {label: 'Snowflake', parts: [{ material: 'chopper' }] }
+      {label: 'Angel', parts: [{ material: 'angel' }] },
+      {label: 'Silver Bell', parts: [{ material: 'sBell' }] },
+      {label: 'Christmas Tree', parts: [{ material: 'tree' }] },
+      {label: 'Gingerbread Man', parts: [{ material: 'gingerbread' }] },
+      {label: 'Reindeer', parts: [{ material: 'deer' }] },
+      {label: 'Snowflake', parts: [{ material: 'snowflake' }] },
+      {label: 'Snowman', parts: [{ material: 'snowman' }] },
+      {label: 'Wreath', parts: [{ material: 'wreath' }] },
     ]
     }]
   },
+  jingle: { name: 'Jingle Bell', parts: [{ material: 'jBell' }] },
 }
