@@ -29,7 +29,7 @@ function purchaseList(rows) {
 }
 
 function amount(material, count) {
-  const unit = material.barLength ? 'bar' : material.unit ?? 'piece'
+  const unit = material.barLength ? 'Bar' : material.unit ?? 'piece'
   return count.toLocaleString('en-US') + ' ' + (count === 1 ? unit : material.plural ?? unit + 's')
 }
 
