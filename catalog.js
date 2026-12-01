@@ -180,7 +180,7 @@ const materials = {
   spearDragon: {
     name: 'Boar Spear Socket - Dragon · AlSi10Mg Aluminum + Sandblasted Matte + Gray',
     unit: 'Print',
-    suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/', label: 'Account' }]
+    suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/'}]
   },
   rakeHandle: {
     name: 'Rake Handle with Ferrule · 66" · AA + Handpicked + No Lacquer',
@@ -188,6 +188,31 @@ const materials = {
     suppliers: [{ name: 'House Handle', url: 'https://www.househandle.com/product-page/rake-handle-with-ferrule?variantId=1d072ae6-957f-43e4-b9c9-5a240f80a89e' }]
   },
   //Rogue's Dagger Materials
+  rogueSkull: {
+    name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
+  },
+  rogueRicasso: {
+    name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
+  },
+  rogueRing: {
+    name: 'Rogues Dagger Guard Blank - Ring · A36/1008 Mild Steel + .50"/12.7mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
+  },
+  rogueGuard: {
+    name: 'Rogues Dagger Guard Blank - Standard · A36/1008 Mild Steel + .50"/12.7mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
+  },
+  rogueHandle: {
+    name: 'Rogues Dagger Handle · A36/1008 Mild Steel + .50"/12.7mm',
+    unit: 'Print',
+    suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/'}]
+  },
   //Dussack Materials
   dussack: {
     name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
