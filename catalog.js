@@ -399,18 +399,20 @@ const products = {
   },
   hhsword: { name: 'Helhound Sword', 
       parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
-  //Seasonal Items
-  chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6, count: 2}, {material: 'stainless3x3', cut: 3 }] },
   
-  familyCros: { name: 'Family Cross', parts: [{ material: 'mild12', cut: 5 }] },
+  //Seasonal Items
+  //Lunar New Year
+  chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6, count: 2}, {material: 'stainless3x3', cut: 3 }] },
+  //Spring
+  familyCros: { name: 'Family Cross', parts: [{ material: 'mild12', cut: 6 }] },
   celticCross: { name: 'Celtic Cross', parts: [{ material: 'celticCross' }] },
-
+  //Summer
   firePoker: { name: 'Fire Poker', parts: [{ material: 'mild12', cut: 36 }] },
   mellowRoaster: { name: 'Marshmallow Roaster', parts: [{ material: 'mild38', cut: 36 }] },
-  
+  //Autumn
   harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
   chopper: { name: 'Herb Chopper', parts: [{ material: 'chopper' }] },
-  
+  //Christmas
   ornament: { name: 'Ornament', options:
     [{label: 'Design', choices: [
       {label: 'Angel', parts: [{ material: 'angel' }] },
