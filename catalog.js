@@ -53,27 +53,27 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   cloverHP: { 
-    name: 'Clover Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Clover Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   dragonHP: { 
-    name: 'Dragon Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Dragon Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   skullHP: { 
-    name: 'Skull Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Skull Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   swordHP: { 
-    name: 'Sword Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Sword Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   tailHP: { 
-    name: 'Whale Tail Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Whale Tail Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -158,7 +158,7 @@ const materials = {
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
-  chopper: {
+  chopper: { //Seasonal
     name: 'Herb Chopper Blank · 1095 + .190"/6.3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
