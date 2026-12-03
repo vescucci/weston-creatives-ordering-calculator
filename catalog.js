@@ -404,7 +404,7 @@ const products = {
   //Lunar New Year
   chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6, count: 2}, {material: 'stainless3x3', cut: 3 }] },
   //Spring
-  familyCros: { name: 'Family Cross', parts: [{ material: 'mild12', cut: 6 }] },
+  familyCros: { name: 'Family Cross', parts: [{ material: 'mild12', cut: 8 }] },
   celticCross: { name: 'Celtic Cross', parts: [{ material: 'celticCross' }] },
   //Summer
   firePoker: { name: 'Fire Poker', parts: [{ material: 'mild12', cut: 36 }] },
