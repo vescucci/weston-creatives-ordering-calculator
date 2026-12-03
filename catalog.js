@@ -361,7 +361,13 @@ const products = {
     ]
     }]
   },
-  rogue: { name: 'Rogues Dagger', parts: [{ material: 'spike'}] },
+  rogue: { name: 'Rogues Dagger', options:
+    [{label: 'Style', choices: [
+      { label: 'Ricasso', parts: [{ material: 'rogueRicasso' }, {material: 'rogueRing'}, {material: 'rogueHandle'}, {material: 'roguePommel'}] },
+      { label: 'Skull',  parts: [{ material: 'rogueSkull' }, {material: 'rogueRing'}, {material: 'rougeHandle'}, {material: 'roguePommel'}] },
+    ]  
+    }]
+  },
   dussack: { name: 'Dussack', parts: [{ material: 'dussack' }] },
   cutlass: { name: 'Cutlass', 
       parts: [{ material: 'cutBlade' }, {material: 'cutSpacer'}, {material: 'cutDGuard'}, {material: 'cutPommel'}] },
