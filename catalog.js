@@ -7,32 +7,37 @@ const locations = [
 const materials = {
   //Pendants
   copper: {
-    name: 'Copper Pendant Blank', 
+    name: 'Copper Pendant Blank · Copper + .125”/3.2mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   flagP: { 
-    name: 'Flag Pendant Blank', 
+    name: 'Flag Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   runeP: { 
-    name: 'Rune Pendant Blank', 
+    name: 'Rune Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   skullP: { 
-    name: 'Skull Pendant Blank', 
+    name: 'Skull Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   beerP: { 
-    name: 'Beerstine Pendant Blank', 
+    name: 'Beerstine Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   dragonP: { 
-    name: 'Dragon Pendant Blank', 
+    name: 'Dragon Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
+  celticCross: { //Seasonal
+    name: 'Celtic Cross Blank · A36/1008 Mild Steel + .104”/2.6mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -43,32 +48,32 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   cutlassHP: { 
-    name: 'Cutlass Hairpin Blank', 
+    name: 'Cutlass Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   cloverHP: { 
-    name: 'Clover Hairpin Blank', 
+    name: 'Clover Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   dragonHP: { 
-    name: 'Dragon Hairpin Blank', 
+    name: 'Dragon Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   skullHP: { 
-    name: 'Skull Hairpin Blank', 
+    name: 'Skull Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   swordHP: { 
-    name: 'Sword Hairpin Blank', 
+    name: 'Sword Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   tailHP: { 
-    name: 'Whale Tail Hairpin Blank', 
+    name: 'Whale Tail Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -120,6 +125,14 @@ const materials = {
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=601'},
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/carbon-steel/0-375-carbon-steel-square-bar-1018-cold-finish/pid/7089'}
+    ]
+  },
+  mild12: { 
+    name: '1018 Mild Steel · 1/2″ Square Bar · 72″', 
+    barLength: 72,
+    suppliers: [
+      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=603'},
+      { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
     ]
   },
   //Knives
@@ -388,6 +401,12 @@ const products = {
       parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
   //Seasonal Items
   chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6, count: 2}, {material: 'stainless3x3', cut: 3 }] },
+  
+  familyCros: { name: 'Family Cross', parts: [{ material: 'mild12', cut: 5 }] },
+  celticCross: { name: 'Celtic Cross', parts: [{ material: 'celticCross' }] },
+
+  firePoker: { name: 'Fire Poker', parts: [{ material: 'mild12', cut: 36 }] },
+  mellowRoaster: { name: 'Marshmallow Roaster', parts: [{ material: 'mild38', cut: 36 }] },
   
   harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
   chopper: { name: 'Herb Chopper', parts: [{ material: 'chopper' }] },
