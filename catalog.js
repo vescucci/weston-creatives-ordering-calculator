@@ -85,7 +85,7 @@ const materials = {
     name: '304 Stainless Steel · 3/8″ Square Bar · 72″',
     barLength: 72,
     suppliers: [
-      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square'},
+      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/stainless-steel-products/stainless-steel-square?product=601'},
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/stainless-steel/0-375-stainless-square-bar-304-304l-annealed-cold-finish/pid/429'}
     ]
   },
@@ -118,7 +118,7 @@ const materials = {
     name: '1018 Mild Steel · 3/8″ Square Bar · 72″', 
     barLength: 72,
     suppliers: [
-      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=599'},
+      { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=601'},
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/buy/carbon-steel/0-375-carbon-steel-square-bar-1018-cold-finish/pid/7089'}
     ]
   },
@@ -127,7 +127,7 @@ const materials = {
     name: 'Railroad Spikes · L-Shape Head · 6" Square Shank', 
     pack: 100, 
     unit: 'Bucket', plural: 'Buckets',
-    suppliers: [{ name: 'Alex Holt from FLT Geosystems', url: '(954) 763-5300', label: 'Office' }]
+    suppliers: [{ name: 'Alex Holt from FLT Geosystems', tel: '(954) 763-5300', label: 'Office' }]
   },
   shoes: { 
     name: 'Horseshoes · Size 0 · Diamond Classic', 
@@ -274,47 +274,47 @@ const materials = {
   },
   //Ornaments
   jBell: { 
-    name: 'Jingle Bell Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Jingle Bell Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   angel: { 
-    name: 'Angel Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Angel Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   sBell: { 
-    name: 'Silver Bell Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Silver Bell Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   tree: { 
-    name: 'Christmas Tree Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Christmas Tree Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   gingerbread: { 
-    name: 'Gingerbread Man Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Gingerbread Man Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   deer: { 
-    name: 'Reindeer Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Reindeer Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   snowflake: { 
-    name: 'Snowflake Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Snowflake Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   snowman: { 
-    name: 'Snowman Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Snowman Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
   wreath: { 
-    name: 'Wreath Ornament Blank · A36/1008 Mild Steel + .06"/2mm', 
+    name: 'Wreath Ornament Blank · A36/1008 Mild Steel + .06"/1.5mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
@@ -387,7 +387,7 @@ const products = {
   hhsword: { name: 'Helhound Sword', 
       parts: [{ material: 'hhBlade' }, {material: 'hhGuard'}, {material: 'hhHandleHalf', count: 2}, {material: 'hhSpacer'}, {material: 'hhPommel'}] },
   //Seasonal Items
-  chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6 }, {material: 'stainless3x3', cut: 3 }] },
+  chopstix: { name: 'Chopsticks & Soy Sauce Dish', parts: [{ material: 'stainless14', cut: 6, count: 2}, {material: 'stainless3x3', cut: 3 }] },
   
   harvest: { name: 'Harvest Knife', parts: [{ material: 'spike' }] },
   chopper: { name: 'Herb Chopper', parts: [{ material: 'chopper' }] },
