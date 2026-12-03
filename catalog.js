@@ -199,20 +199,26 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
   },
   rogueRing: {
-    name: 'Rogues Dagger Guard Blank - Ring · A36/1008 Mild Steel + .50"/12.7mm',
+    name: 'Rogues Dagger Guard Blank - Ring · A36/1008 Mild Steel + .250"/6.3mm',
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
   },
   rogueGuard: {
-    name: 'Rogues Dagger Guard Blank - Standard · A36/1008 Mild Steel + .50"/12.7mm',
+    name: 'Rogues Dagger Guard Blank - Standard · A36/1008 Mild Steel + .250"/6.3mm',
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
   },
   rogueHandle: {
-    name: 'Rogues Dagger Handle · A36/1008 Mild Steel + .50"/12.7mm',
+    name: 'Rogues Dagger Handle · ASA + 100% Infill + Black + Standard Finish',
     unit: 'Print',
     suppliers: [{ name: 'Craft Cloud', url: 'https://craftcloud3d.com/'}]
   },
+  roguePommel: {
+    name: 'Rogues Dagger Pommel · A36/1008 Mild Steel + .50"/12.7mm',
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
+  },
+  
   //Dussack Materials
   dussack: {
     name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
@@ -364,7 +370,7 @@ const products = {
   rogue: { name: 'Rogues Dagger', options:
     [{label: 'Style', choices: [
       { label: 'Ricasso', parts: [{ material: 'rogueRicasso' }, {material: 'rogueRing'}, {material: 'rogueHandle'}, {material: 'roguePommel'}] },
-      { label: 'Skull',  parts: [{ material: 'rogueSkull' }, {material: 'rogueRing'}, {material: 'rougeHandle'}, {material: 'roguePommel'}] },
+      { label: 'Skull',  parts: [{ material: 'rogueSkull' }, {material: 'rogueRing'}, {material: 'rogueHandle'}, {material: 'roguePommel'}] }
     ]  
     }]
   },
@@ -374,7 +380,7 @@ const products = {
   spear: { name: 'Boar Spear', options:
     [{label: 'Style', choices: [
       { label: 'Standard', parts: [{ material: 'spearhead' }, {material: 'rakeHandle'}, {material: 'spearSocket'}] },
-      { label: 'Dragon',  parts: [{ material: 'spearhead' }, {material: 'rakeHandle'}, {material: 'spearDragon'}] },
+      { label: 'Dragon',  parts: [{ material: 'spearhead' }, {material: 'rakeHandle'}, {material: 'spearDragon'}] }
     ]  
     }]
   },
