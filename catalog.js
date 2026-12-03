@@ -189,12 +189,12 @@ const materials = {
   },
   //Rogue's Dagger Materials
   rogueSkull: {
-    name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
+    name: 'Rogues Dagger Skull Blade Blank · 4130 Chromoly + .190"/4.8mm',
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
   },
   rogueRicasso: {
-    name: 'Dussack Sword Blank · 4130 Chromoly + .190"/4.8mm',
+    name: 'Rogues Dagger Ricasso Blade Blank  · 4130 Chromoly + .190"/4.8mm',
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/' }]
   },
