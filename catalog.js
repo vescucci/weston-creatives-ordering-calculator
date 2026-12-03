@@ -48,7 +48,7 @@ const materials = {
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
   cutlassHP: { 
-    name: 'Cutlass Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm'', 
+    name: 'Cutlass Hairpin Blank · A36/1008 Mild Steel + .188”/4.8mm', 
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },  
