@@ -26,6 +26,11 @@ const materials = {
     unit: 'Blank',
     suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
   },
+  crossP: { 
+    name: 'Cross Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
+    unit: 'Blank',
+    suppliers: [{ name: 'Send Cut Send', url: 'https://app.sendcutsend.com/', label: 'Account' }]
+  },
   beerP: { 
     name: 'Beerstine Pendant Blank · A36/1008 Mild Steel + .119”/3mm', 
     unit: 'Blank',
@@ -341,6 +346,7 @@ const products = {
       { label: 'Flag', parts: [{ material: 'flagP' }] },
       { label: 'Rune', parts: [{ material: 'runeP' }] },
       { label: 'Skull', parts: [{ material: 'skullP' }] },
+      { label: 'Cross', parts: [{ material: 'crossP' }] },
       { label: 'Beerstine', parts: [{ material: 'beerP' }] },
       { label: 'Dragon', parts: [{ material: 'dragonP' }] },
     ]
