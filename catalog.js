@@ -119,7 +119,7 @@ const materials = {
   mild14: { 
     name: '1018 Mild Steel · 1/4″ Square Bar · 72″', 
     barLength: 72,
-    pricing: '$7.00',
+    unitPriceCents: 700,
     suppliers: [
       { name: 'Metals Depot', url: 'https://www.metalsdepot.com/cold-finish-steel-products/cold-finish-steel-square?product=599'},
       { name: 'Online Metals', url: 'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-carbon-steel-square-bar-1018-cold-finish/pid/7088'}
