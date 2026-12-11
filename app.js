@@ -24,7 +24,7 @@ function purchaseList(rows) {
   }
   return [...totals].map(([id, count]) => {
     const material = materials[id]
-    return { material, count: Math.ceil(count / (material.pack ?? 1)) }
+    return { id, material, count: Math.ceil(count / (material.pack ?? 1)) }
   })
 }
 
