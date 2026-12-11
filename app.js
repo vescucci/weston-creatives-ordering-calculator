@@ -219,13 +219,6 @@ get('submit').addEventListener('submit', event => {
     }
   })
 
-  for (const [name, group] of groups) {
-    if (group.priced > 0) {
-      const label = group.missing > 0 ? ' priced subtotal' : ' subtotal'
-      addSummary(name + label, currency.format(group.cents / 100))
-    }
-  }
-
   if (pricedLines > 0) {
     const label = missingLines > 0 ? 'Priced subtotal' : 'Materials total'
     addSummary(label, currency.format(subtotalCents / 100))
