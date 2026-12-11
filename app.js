@@ -152,14 +152,60 @@ get('submit').addEventListener('submit', event => {
   get('order-location').textContent = get('location').value
   const purchases = get('purchases')
   purchases.replaceChildren()
+    const currency = new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD'
+  })
+  const groups = new Map()
+  let subtotalCents = 0
+  let pricedLines = 0
+  let missingLines = 0
+
+  function addSummary(label, value) {
+    const row = purchases.insertRow()
+    const heading = row.insertCell()
+    heading.colSpan = 4
+    heading.textContent = label
+    row.insertCell().textContent = value
+    row.insertCell().colSpan = 2
+  }
+
   purchaseList(rows).forEach(({ material, count }, index) => {
     const row = purchases.insertRow()
     row.insertCell().textContent = index + 1
     row.insertCell().textContent = material.name
     row.insertCell().textContent = amount(material, count)
+
+    const unitPrice = row.insertCell()
+    const lineTotal = row.insertCell()
+    const groupName = material.group ?? material.name
+
+    if (!groups.has(groupName)) {
+      groups.set(groupName, { cents: 0, priced: 0, missing: 0 })
+    }
+
+    const group = groups.get(groupName)
+    const cents = material.unitPriceCents
+
+    if (Number.isSafeInteger(cents) && cents >= 0) {
+      const lineCents = cents * count
+      unitPrice.textContent = currency.format(cents / 100)
+      lineTotal.textContent = currency.format(lineCents / 100)
+      group.cents += lineCents
+      group.priced++
+      subtotalCents += lineCents
+      pricedLines++
+    } else {
+      unitPrice.textContent = 'Price needed'
+      lineTotal.textContent = '—'
+      group.missing++
+      missingLines++
+    }
+
     const suppliers = material.suppliers ?? []
     addLines(row.insertCell(), suppliers.length ? suppliers.map(supplier => supplier.name) : ['—'])
     const links = row.insertCell()
+
     for (const supplier of suppliers) {
       if (!supplier.url) continue
       const line = document.createElement('div')
@@ -172,6 +218,22 @@ get('submit').addEventListener('submit', event => {
       links.append(line)
     }
   })
+
+  for (const [name, group] of groups) {
+    if (group.priced > 0) {
+      const label = group.missing > 0 ? ' priced subtotal' : ' subtotal'
+      addSummary(name + label, currency.format(group.cents / 100))
+    }
+  }
+
+  if (pricedLines > 0) {
+    const label = missingLines > 0 ? 'Priced subtotal' : 'Materials total'
+    addSummary(label, currency.format(subtotalCents / 100))
+  }
+
+  if (missingLines > 0) {
+    addSummary('Purchase lines needing a price', String(missingLines))
+  }
   get('calculator').hidden = true
   get('order').hidden = false
   get('order-title').focus()
